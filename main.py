@@ -4,10 +4,8 @@ import os
 from pathlib import Path
 
 
-LINE = (
-    "The food critic choked on a breadstick. "
-    "The chef asked the paramedics to use the service entrance."
-)
+# The choking sets up the emergency; the chef's misplaced priority delivers the payoff.
+LINE = "The food critic choked on a breadstick. The chef asked the paramedics to use the service entrance."
 
 
 def main():
